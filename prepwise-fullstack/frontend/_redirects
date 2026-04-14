@@ -1,0 +1,9 @@
+# Page routes
+/about        /pages/about.html        200
+/contact      /pages/contact.html      200
+/features     /pages/features.html     200
+/login        /pages/login.html        200
+/signup       /pages/signup.html       200
+/dashboard    /pages/dashboard.html    200
+/interview    /pages/interview.html    200
+/report       /pages/report.html       200
